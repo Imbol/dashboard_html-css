@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reportes</title>
+  <link rel="stylesheet" href="Style.css">
+
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+  />
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</head>
+
+<body>
+  <section class="reportes-fidelizacion">
+
+    <div class="container-card">
+      <!-- PUNTOS ENTREGADOS -->
+      <div class="container-puntos-entregados">
+        <div>
+          <div class="card-graficas">
+            <div class="puntos_entregados">
+              <h4>Puntos Entregados</h4>
+              <p class="subtitle">Por día</p>
+            </div>
+            <div class="grafica">
+              <canvas class="puntosEntregados" id="puntosEntregados"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- VISITA POR GENERO -->
+      <div class="container-visita-genero">
+        <div>
+          <div class="card-graficas">
+            <div class="visita-genero">
+              <h4>Visitas por Género</h4>
+              <div class="chart-legend">
+                <div class="legend-item">
+                    <div class="legend-dot hombres"></div>
+                    <span>Hombres</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-dot mujeres"></div>
+                    <span>Mujeres</span>
+                </div>
+              </div>
+            </div>        
+            <div class="grafica">    
+              <canvas class="visitaGenero" id="visitaGenero"></canvas>
+            </div>  
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="container-card">
+      <!-- Coin IN VS Fidelización -->
+      <div class="card-graficas">
+            <p class="titulo">Coin IN VS Fidelización</p>
+        <div class="cantidad-total" id="cantidadTotalFidelizacion">$0</div>
+        
+        <div class="comparacion">
+            <div class="seccion">
+                <div class="subtitulo">Coin IN</div>
+                <div class="valor" id="cantidadCoinin">$0</div>
+            </div>
+            
+            <div class="vs">vs</div>
+            
+            <div class="seccion">
+                <div class="subtitulo">Fidelización</div>
+                <div class="valor" id="cantidadFidelizacion">$0</div>
+            </div>
+        </div>
+        
+        <div class="barra-progreso-container">          
+            <div class="barra-progreso-Coinin" id="progresoCoinin"></div>
+            <div class="barra-progreso-Fidelizacion" id="progresoFidelizacion"></div>
+        </div>
+        
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-dot Coinin"></div>
+                <span id="porcentajeCoinin">0%</span>
+            </div>
+            <div class="stat-item">
+                <div class="stat-dot Fidelizacion"></div>
+                <span id="porcentajeFidelizacion">0%</span>
+            </div>
+        </div>
+
+          </div>
+
+
+      <!-- Coin IN por Género -->
+          <div class="card-graficas">
+            <p class="titulo">Coin IN por Género</p>
+        <div class="cantidad-total" id="cantidadTotalGenero">$0</div>
+        
+        <div class="comparacion">
+            <div class="seccion">
+                <div class="subtitulo">Hombres</div>
+                <div class="valor" id="cantidadHombre">$0</div>
+            </div>
+            
+            <div class="vs">vs</div>
+            
+            <div class="seccion">
+                <div class="subtitulo">Mujeres</div>
+                <div class="valor" id="cantidadMujer">$0</div>
+            </div>
+        </div>
+        
+        <div class="barra-progreso-container">          
+            <div class="barra-progreso-hombre" id="progresoHombre"></div>
+            <div class="barra-progreso-mujer" id="progresoMujer"></div>
+        </div>
+        
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-dot hombre"></div>
+                <span id="porcentajeHombre">0%</span>
+            </div>
+            <div class="stat-item">
+                <div class="stat-dot mujer"></div>
+                <span id="porcentajeMujer">0%</span>
+            </div>
+        </div>
+
+          </div>
+        </div>
+
+
+        <div class="container-card">
+          <!-- CONTADORES TOTALES -->
+          <div class="card-graficas">
+            <div class="contadores">
+              <h4>Contadores Totales</h4>
+            </div>
+            <div class="grafica">
+              <canvas id="contadoresTotales"></canvas>
+            </div>
+            <p class="hours">$22.500</p>
+          </div>
+
+          <!-- CONTADORES COIN IN HORA -->
+          <div class="card-graficas">
+            <div class="coin-hora">
+              <h4>Coin In por Hora</h4>
+            </div>
+            <div class="grafica">
+              <canvas id="coinHora"></canvas>
+            </div>
+            <p class="hours">$22.500</p>
+          </div>
+        </div>
+        
+
+        <div class="container-card"> 
+          <!-- MEJORES FABRICANTES -->
+          <div class="card-graficas">
+            <div class="fabricantes">
+              <h4>Mejores Fabricantes</h4>
+              <p class="subtitle">+ Puntos</p>
+            </div>
+            <div class="grafica">
+              <canvas id="mejoresFabricantes"></canvas>
+            </div>
+          </div>
+
+          <!-- MEJORES MODELOS -->
+          <div class="card-graficas">
+            <div class="modelos">
+              <h4>Mejores Modelos</h4>
+              <p class="subtitle">+ Puntos</p>
+            </div>
+            <div class="grafica">
+              <canvas id="mejoresModelos"></canvas>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- HORA MAS CONCURRIDA -->
+         <div class="container-card">
+          <div class="card-graficas_mapa-calor">
+            <div class="hora-concurrida">
+              <h4>Hora más concurrida</h4>
+              <p>mapa de calor</p>
+            </div>
+        
+            <div class="heatmap-container" id="heatmapContainer">
+            <!-- Las filas se generarán dinámicamente -->
+            </div>
+            
+            <div class="day-labels">
+              <div class="day-label">Lun</div>
+              <div class="day-label">Mar</div>
+              <div class="day-label">Mie</div>
+              <div class="day-label">Jue</div>
+              <div class="day-label">Vie</div>
+              <div class="day-label">Sab</div>
+              <div class="day-label">Dom</div>
+            </div>
+
+
+            <div class="legend">
+              <div class="legend-gradient"></div>
+              <div class="legend-labels">
+                <span>Mas Visitas</span>
+                <span>Menos Visitas</span>
+              </div>
+            </div>
+            
+            <div class="tooltip" id="tooltip"></div>
+
+          </div>
+         </div> 
+  </section>
+</body>
+
+
+</html>
